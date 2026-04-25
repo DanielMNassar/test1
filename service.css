@@ -1,0 +1,142 @@
+.services-grid .service-card {
+  padding: 28px;
+  transition: transform 0.25s ease;
+}
+
+.services-grid .service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.price {
+  display: block;
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+.package-grid .package-card {
+  padding: 30px;
+  text-align: center;
+}
+
+.package-tag {
+  display: inline-block;
+  margin-bottom: 14px;
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--primary);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.package-card h3 {
+  margin-bottom: 8px;
+}
+
+.package-card strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 16px;
+}
+
+.package-card ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.featured-package {
+  border: 2px solid rgba(15, 118, 110, 0.25);
+}
+
+.comparison {
+  overflow: hidden;
+}
+
+.comparison-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+
+.comparison-row > div {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.comparison-row > div:first-child {
+  text-align: left;
+}
+
+.comparison-head {
+  background: #f8fafc;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.service-cart {
+  position: fixed;
+  right: 18px;
+  bottom: 90px;
+  width: 250px;
+  padding: 22px;
+  z-index: 250;
+}
+
+.service-cart h3 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.service-cart p {
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.service-cart .btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+@media (max-width: 992px) {
+  .comparison-row {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  }
+
+  .service-cart {
+    width: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .comparison {
+    overflow-x: auto;
+  }
+
+  .comparison-row {
+    min-width: 560px;
+  }
+
+  .service-cart {
+    left: 16px;
+    right: 16px;
+    bottom: 82px;
+    width: auto;
+  }
+}

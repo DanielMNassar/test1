@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SparkleNest | Booking</title>
+  <link rel="stylesheet" href="common.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+  <a class="whatsapp-float" href="https://wa.me/96170123456" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">SparkleNest</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a class="active" href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="booking.html" class="btn desktop-cta">Book Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero reveal">
+      <div class="container">
+        <span class="eyebrow">Book a Cleaning</span>
+        <h1>Tell us what you need and we’ll handle the rest</h1>
+        <p>Simple booking, flexible scheduling, and clear service details.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="booking-steps">
+          <div class="step-pill active">1. Service</div>
+          <div class="step-pill active">2. Date</div>
+          <div class="step-pill">3. Details</div>
+          <div class="step-pill">4. Confirmation</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light reveal">
+      <div class="container booking-layout">
+        <form class="booking-form card" id="bookingForm">
+          <h2>Booking Form</h2>
+
+          <div class="form-row">
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email Address" required />
+          </div>
+
+          <div class="form-row">
+            <input type="tel" placeholder="Phone Number" required />
+            <input type="text" placeholder="Location" required />
+          </div>
+
+          <div class="form-row">
+            <select id="primaryService" required>
+              <option value="" data-price="0">Select Service</option>
+              <option value="Home Cleaning" data-price="45">Home Cleaning</option>
+              <option value="Deep Cleaning" data-price="75">Deep Cleaning</option>
+              <option value="Office Cleaning" data-price="60">Office Cleaning</option>
+              <option value="Move In / Move Out" data-price="90">Move In / Move Out</option>
+              <option value="Sofa & Carpet Cleaning" data-price="55">Sofa & Carpet Cleaning</option>
+              <option value="Post-Construction Cleaning" data-price="120">Post-Construction Cleaning</option>
+            </select>
+
+            <select id="frequency">
+              <option value="1">One Time</option>
+              <option value="0.95">Weekly</option>
+              <option value="0.97">Bi-Weekly</option>
+              <option value="0.98">Monthly</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <input type="date" required />
+            <input type="time" required />
+          </div>
+
+          <div class="form-row">
+            <select>
+              <option>Apartment / Small Home</option>
+              <option>Medium Home</option>
+              <option>Large Home</option>
+              <option>Office Space</option>
+            </select>
+
+            <select>
+              <option>Morning</option>
+              <option>Afternoon</option>
+              <option>Evening</option>
+            </select>
+          </div>
+
+          <div class="extra-services">
+            <h3>Extra Services</h3>
+            <label><input type="checkbox" class="extra-check" data-price="10" /> Inside Fridge (+$10)</label>
+            <label><input type="checkbox" class="extra-check" data-price="12" /> Inside Oven (+$12)</label>
+            <label><input type="checkbox" class="extra-check" data-price="18" /> Window Cleaning (+$18)</label>
+            <label><input type="checkbox" class="extra-check" data-price="20" /> Carpet Add-On (+$20)</label>
+          </div>
+
+          <textarea placeholder="Extra notes"></textarea>
+
+          <button type="submit" class="btn">Submit Booking</button>
+          <p class="success-message" id="bookingSuccess">Thank you! Your request has been received. Our team will contact you soon.</p>
+        </form>
+
+        <aside class="summary-box card">
+          <h2>Booking Summary</h2>
+
+          <div class="summary-group">
+            <h3>Selected Services</h3>
+            <ul id="selectedServicesList">
+              <li>No services added yet.</li>
+            </ul>
+          </div>
+
+          <div class="summary-group">
+            <h3>Benefits</h3>
+            <ul class="benefit-list">
+              <li>Quick response</li>
+              <li>Flexible scheduling</li>
+              <li>Trusted cleaners</li>
+              <li>Transparent pricing</li>
+            </ul>
+          </div>
+
+          <div class="estimate-box">
+            <p>Estimated Total</p>
+            <strong id="estimatedTotal">$0</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>SparkleNest</h3>
+        <p>Premium cleaning for homes, offices, and modern spaces.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+961 70 123 456</p>
+        <p>info@sparklenest.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SparkleNest Cleaning Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

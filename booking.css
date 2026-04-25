@@ -1,0 +1,128 @@
+.booking-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.step-pill {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.step-pill.active {
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--primary);
+  border-color: rgba(15, 118, 110, 0.25);
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.booking-form {
+  padding: 30px;
+}
+
+.booking-form h2 {
+  margin-bottom: 18px;
+}
+
+.extra-services {
+  margin-bottom: 18px;
+}
+
+.extra-services h3 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.extra-services label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.summary-box {
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+}
+
+.summary-box h2 {
+  margin-bottom: 18px;
+}
+
+.summary-group {
+  margin-bottom: 20px;
+}
+
+.summary-group h3 {
+  font-size: 1rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.summary-group ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.benefit-list li {
+  position: relative;
+  padding-left: 16px;
+}
+
+.benefit-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+}
+
+.estimate-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+.estimate-box p {
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.estimate-box strong {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.success-message {
+  display: none;
+  margin-top: 16px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.success-message.show {
+  display: block;
+}
+
+@media (max-width: 992px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-box {
+    position: static;
+  }
+}
